@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XII TKJ 4</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0ea5e9', // biru muda
+            dark: '#020617'      // hitam kebiruan
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950"
+>
+
+  <!-- Navbar -->
+  <nav class="bg-black/60 backdrop-blur fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class=" font-bold text-primary">XII TKJ 4</h1>
+      <ul class="flex gap-6 text-sm">
+        <li><a href="#home" class="hover:text-primary">Home</a></li>
+        <li><a href="#profil" class="hover:text-primary">Profil</a></li>
+        <li><a href="#struktur" class="hover:text-primary">Struktur</a></li>
+        <li><a href="#siswa" class="hover:text-primary">Siswa</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="py-16 md:py-24 px-4 sm:px-6 overflow-hidden relative min-h-screen flex items-center justify-center
+         bg-[url('foto/kelas.jpeg')] bg-cover bg-cente">
+     <div class="h-24 bg-gradient-to-b from-black/0 to-black"></div>
+
+
+     <div class="absolute inset-0 bg-black/70"></div>
+    <div class="relative z-10 text-center">
+  <!-- judul, teks, stats -->
+    <img src="j.jpeg" alt="">
+</div>
+
+
+    <div class="absolute -top-40 left-1/2 -translate-x-1/2
+        w-[500px] h-[500px] bg-blue-500/20 blur-[120px]
+        rounded-full"></div>
+
+    <div class="absolute inset-0 
+        bg-[radial-gradient(circle_at_1px_1px,#1e293b_1px,transparent_0)]
+        bg-[size:40px_40px] opacity-30 pointer-events-none"></div>
+    <div class="absolute inset-0 
+        bg-[radial-gradient(circle_at_1px_1px,#1e293b_1px,transparent_0)] 
+        bg-[size:40px_40px] opacity-30"></div>
+
+
+    <!-- Background grid -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,#1e293b_1px,transparent_0)] bg-[size:40px_40px] opacity-30"></div>
+
+    <!-- Floating icons -->
+    <i class="fa-solid fa-server absolute top-24 left-16 text-primary/20 text-5xl"></i>
+    <i class="fa-solid fa-network-wired absolute bottom-32 right-20 text-primary/20 text-6xl"></i>
+    <i class="fa-solid fa-laptop-code absolute top-40 right-32 text-primary/10 text-5xl"></i>
+
+    <!-- Content -->
+    <div class="relative mt-20">
+      <h2 class="text-xl sm:text-5xl md:text-5xl
+        text-gray-200 font-extrabold mb-4">
+        Kelas <span class="bg-gradient-to-r from-sky-400 via-cyan-300 to-sky-500 
+        bg-clip-text text-transparent">
+            XII TKJ 4
+            </span>
+
+      </h2>
+      <p class="text-gray-400 max-w-xl mx-auto mb-8">
+        Ini adalah website kelas kami XII TKJ 4
+      </p>
+
+      <!-- Stats -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+        <div class="bg-black/50 backdrop-blur p-4 rounded-xl">
+          <i class="fa-solid fa-users text-primary text-2xl mb-2"></i>
+          <p class="text-xl text-gray-200 font-bold">32+</p>
+          <span class="text-sm text-gray-400">Siswa</span>
+        </div>
+        <div class="bg-black/50 backdrop-blur p-4 rounded-xl">
+          <i class="fa-solid fa-chalkboard-user text-primary text-2xl mb-2"></i>
+          <p class="text-xl text-gray-200 font-bold">1</p>
+          <span class="text-sm text-gray-400">Wali Kelas</span>
+        </div>
+        <div class="bg-black/50 backdrop-blur p-4 rounded-xl">
+          <i class="fa-solid fa-network-wired text-primary text-2xl mb-2"></i>
+          <p class="text-xl text-gray-200 font-bold">TKJ</p>
+          <span class="text-sm text-gray-400">Jurusan</span>
+        </div>
+        <div class="bg-black/50 backdrop-blur p-4 rounded-xl">
+          <i class="fa-solid fa-school text-primary text-2xl mb-2"></i>
+          <p class="text-xl text-gray-200 font-bold">XII</p>
+          <span class="text-sm text-gray-400">Angkatan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil Kelas -->
+  <section id="profil" class="py-16 md:py-24 px-4 sm:px-6 overflow-hidden">
+
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-primary mb-6 flex items-center gap-3">
+        <i class="fa-solid fa-network-wired"></i>
+        Profil Kelas
+      </h3>
+      <p class="text-gray-300 leading-relaxed">
+        XII TKJ 4 adalah kelas jurusan Teknik Komputer dan Jaringan di SMK Bina Islam Mandiri Kersana.
+        Kami mempelajari jaringan komputer, perakitan PC, server, troubleshooting, dan teknologi IT lainnya.
+        Website ini dibuat sebagai profil resmi kelas dan dokumentasi siswa.
+      </p>
+    </div>
+  </section>
+
+  <div class="animate opacity-0 translate-y-6 transition-all duration-700">
+  ...
+</div>
+
+  <section id="struktur" class="py-16 md:py-24 px-4 sm:px-6 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-primary mb-10 flex items-center gap-3">
+        <i class="fa-solid fa-sitemap"></i>
+        Struktur Kelas
+      </h3>
+      <div class="bg-black/50 backdrop-blur p-4 rounded-xl 
+        border border-primary/20 hover:border-primary/60 
+        hover:scale-105 transition">
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-black/50 p-6 rounded-xl text-center">
+          <h4 class="font-semibold text-gray-200 text-lg"><i class="fa-solid fa-chalkboard-user text-primary mr-2"></i>Wali Kelas</h4>
+          <p class="text-gray-400 mt-2">KURNIAWAN</p>
+        </div>
+        <div class="bg-black/50 p-6 rounded-xl text-center">
+          <h4 class="font-semibold text-gray-200 text-lg"><i class="fa-solid fa-user-tie text-primary mr-2"></i>Ketua Kelas</h4>
+          <p class="text-gray-400 mt-2">FUJIANSAH</p>
+        </div>
+        <div class="bg-black/50 p-6 rounded-xl text-center">
+          <h4 class="font-semibold text-gray-200 text-lg"><i class="fa-solid fa-user-shield text-primary mr-2"></i>Wakil Ketua</h4>
+          <p class="text-gray-400 mt-2">NIZAR ADNAN</p>
+        </div>
+        <div class="bg-black/50 p-6 rounded-xl text-center">
+          <h4 class="font-semibold text-gray-200 text-lg"><i class="fa-solid fa-keyboard text-primary mr-2"></i>Sekretaris</h4>
+          <p class="text-gray-400 mt-2">WIDEA</p>
+        </div>
+        <div class="bg-black/50 p-6 rounded-xl text-center">
+          <h4 class="font-semibold text-gray-200 text-lg"><i class="fa-solid fa-wallet text-primary mr-2"></i>Bendahara</h4>
+          <p class="text-gray-400 mt-2">ANNIDA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daftar Siswa -->
+  <section id="siswa" class="py-16 md:py-24 px-4 sm:px-6 overflow-hidden">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+
+    <div class="absolute inset-0 
+                bg-[radial-gradient(circle_at_1px_1px,#1e293b_1px,transparent_0)]
+                bg-[size:40px_40px] opacity-30 pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-primary mb-10 flex items-center gap-3">
+        <i class="fa-solid fa-users"></i>
+        Daftar Siswa
+      </h3>
+      <div class="grid grid-cols-3 md:grid-cols-4 gap-2 sm:gap-4">
+        <!-- Card Siswa -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap- group relative bg-black/50 rounded-xl overflow-hidden cursor-pointer
+                    transition-all duration-300
+                    hover:shadow-[0_0_25px_#0ea5e9]
+                    ">
+            
+          <img src="foto-siswa/siswa1.jpeg" alt="Nama Siswa" class="w-full aspect-square object-cover rounded-md
+           bg-black/50 rounded-xl p-3 sm:p-5
+                       grayscale group-hover:grayscale-0
+                    transition duration-300" />
+          <div class="p-4">
+            <p class="font-semibold text-gray-200">Evi Julianti</p>
+            <span class="text-sm text-gray-400">@Lyaass_</span>
+            
+          </div>
+        </div>
+
+        <div class="group relative bg-black/50 rounded-xl overflow-hidden cursor-pointer
+                    transition-all duration-300
+                    hover:shadow-[0_0_25px_#0ea5e9]
+                    ">
+          <img src="foto-siswa/siswa2.jpeg" alt="Nama Siswa" class="w-full aspect-square object-cover rounded-md
+           bg-black/50 rounded-xl p-3 sm:p-5
+                    grayscale group-hover:grayscale-0
+                    transition duration-300" />
+          <div class="p-4">
+            <p class="font-semibold">Nur Istiqomah</p>
+            <span class="text-sm text-gray-400">MBUH</span>
+          </div>
+        </div>
+
+        <div class="group relative bg-black/50 rounded-xl overflow-hidden cursor-pointer
+                    transition-all duration-300
+                    hover:shadow-[0_0_25px_#0ea5e9]
+                    ">
+          <img src="foto-siswa/siswa3.jpeg" alt="Nama Siswa" class="w-full aspect-square object-cover rounded-md
+           bg-black/50 rounded-xl p-3 sm:p-5
+                    grayscale group-hover:grayscale-0
+                    transition duration-300r" />
+          <div class="p-4">
+            <p class="font-semibold">Sifa Nirmala</p>
+            <span class="text-sm text-gray-400">MBUH</span>
+          </div>
+        </div>
+
+         <div class="group relative bg-black/50 rounded-xl overflow-hidden cursor-pointer
+                    transition-all duration-300
+                    hover:shadow-[0_0_25px_#0ea5e9]
+                    ">
+          <img src="foto-siswa/siswa4.jpeg" alt="Nama Siswa" class="w-full aspect-square object-cover rounded-md
+           bg-black/50 rounded-xl p-3 sm:p-5
+                    grayscale group-hover:grayscale-0
+                    transition duration-300r" />
+          <div class="p-4">
+            <p class="font-semibold">Ulya Najwa</p>
+            <span class="text-sm text-gray-400">MBUH</span>
+          </div>
+        </div>
+
+        <div class="group relative bg-black/50 rounded-xl overflow-hidden cursor-pointer
+                    transition-all duration-300
+                    hover:shadow-[0_0_25px_#0ea5e9]
+                    ">
+          <img src="foto-siswa/siswa6.jpeg" alt="Nama Siswa" class="w-full aspect-square object-cover rounded-md
+           bg-black/50 rounded-xl p-3 sm:p-5
+                    grayscale group-hover:grayscale-0
+                    transition duration-300r" />
+          <div class="p-4">
+            <p class="font-semibold">Wiranto Adi</p>
+            <span class="text-sm text-gray-400">MBUH</span>
+          </div>
+        </div>
+
+        <div class="group relative bg-black/50 rounded-xl overflow-hidden cursor-pointer
+                    transition-all duration-300
+                    hover:shadow-[0_0_25px_#0ea5e9]
+                    ">
+          <img src="foto-siswa/siswa7.jpeg" alt="Nama Siswa" class="w-full aspect-square object-cover rounded-md
+           bg-black/50 rounded-xl p-3 sm:p-5
+                    grayscale group-hover:grayscale-0
+                    transition duration-300r" />
+          <div class="p-4">
+            <p class="font-semibold">Oh my fuji</p>
+            <span class="text-sm text-gray-400">MBUH</span>
+          </div>
+        </div>
+
+        <div class="bg-black/50 p-4 rounded-lg">2. Nama Siswa</div>
+        <div class="bg-black/50 p-4 rounded-lg">3. Nama Siswa</div>
+        <div class="bg-black/50 p-4 rounded-lg">4. Nama Siswa</div>
+        <div class="bg-black/50 p-4 rounded-lg">5. Nama Siswa</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-500 text-sm">
+    © 2025 XII TKJ 4 – SMK Bina Islam Mandiri Kersana
+  </footer>
+
+  <script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.remove('opacity-0','translate-y-6')
+    }
+  })
+})
+
+document.querySelectorAll('.animate').forEach(el => observer.observe(el))
+</script>
+
+
+</body>
+</html>
